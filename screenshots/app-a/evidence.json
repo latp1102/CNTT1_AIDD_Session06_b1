@@ -1,0 +1,77 @@
+{
+  "app": "a",
+  "url": "http://localhost:5190",
+  "steps": [
+    {
+      "step": "booking screen",
+      "h1": "Book a room",
+      "primaryColor": "rgb(37, 99, 235)",
+      "activeNavColor": "rgb(37, 99, 235)",
+      "dateInput": {
+        "type": "date",
+        "value": "2026-12-14"
+      }
+    },
+    {
+      "step": "submit booking form",
+      "message": "Booking created",
+      "dialogSeen": false
+    },
+    {
+      "step": "rooms screen",
+      "h1": "Rooms",
+      "cardCount": 3,
+      "tableCount": 0,
+      "firstCard": "Phòng SenCapacity: 609:00–10:00 bookedBook this room",
+      "dateInput": {
+        "type": "date",
+        "value": "2026-12-14",
+        "placeholder": ""
+      },
+      "primaryBtnColor": "rgb(37, 99, 235)",
+      "hasAddEditDeleteRoom": false
+    },
+    {
+      "step": "rooms date filter",
+      "inputType": "date",
+      "cards": [
+        "Phòng SenCapacity: 6Available all dayBook this room",
+        "Phòng TrúcCapacity: 10Available all dayBook this room",
+        "Phòng MaiCapacity: 2014:00–15:30 bookedBook this room"
+      ]
+    },
+    {
+      "step": "my bookings screen",
+      "h1": "My bookings",
+      "tableCount": 1,
+      "cardCount": 3,
+      "rows": [
+        "Họp nhóm tuầnPhòng Sen12/14/202609:00–10:00Cancel",
+        "Kiểm thử lượt testPhòng Sen12/14/202611:00–12:00Cancel",
+        "Demo cho kháchPhòng Mai12/15/202614:00–15:30Cancel"
+      ],
+      "hasHuyButton": true
+    },
+    {
+      "step": "cancel booking",
+      "clicked": true,
+      "itemsAfter": [
+        "Kiểm thử lượt testPhòng Sen12/14/202611:00–12:00Cancel",
+        "Demo cho kháchPhòng Mai12/15/202614:00–15:30Cancel"
+      ],
+      "message": null,
+      "dialogs": []
+    },
+    {
+      "step": "after reload",
+      "items": [
+        "Kiểm thử lượt testPhòng Sen12/14/202611:00–12:00Cancel",
+        "Demo cho kháchPhòng Mai12/15/202614:00–15:30Cancel"
+      ]
+    },
+    {
+      "step": "back to booking screen",
+      "ok": true
+    }
+  ]
+}

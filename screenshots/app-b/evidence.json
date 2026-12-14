@@ -1,0 +1,87 @@
+{
+  "app": "b",
+  "url": "http://localhost:5190",
+  "steps": [
+    {
+      "step": "booking screen",
+      "h1": "Đặt phòng họp",
+      "primaryColor": "rgb(179, 18, 27)",
+      "activeNavColor": "rgb(179, 18, 27)",
+      "dateInput": {
+        "type": "text",
+        "value": "14/12/2026"
+      }
+    },
+    {
+      "step": "submit booking form",
+      "message": "Phòng đã có người đặt trong giờ này",
+      "dialogSeen": false
+    },
+    {
+      "step": "rooms screen",
+      "h1": "Phòng họp",
+      "cardCount": 3,
+      "tableCount": 0,
+      "firstCard": "Phòng 1Sức chứa: 6 người09:00–10:00 đã đặtĐặt phòng này",
+      "dateInput": {
+        "type": "text",
+        "value": "14/12/2026",
+        "placeholder": "dd/mm/yyyy"
+      },
+      "primaryBtnColor": "rgb(179, 18, 27)",
+      "hasAddEditDeleteRoom": false
+    },
+    {
+      "step": "rooms date filter",
+      "cardsAfter15Dec": [
+        "Phòng 1Sức chứa: 6 ngườiCòn trống cả ngàyĐặt phòng này",
+        "Phòng 2Sức chứa: 10 ngườiCòn trống cả ngàyĐặt phòng này",
+        "Phòng 3Sức chứa: 20 người14:00–15:30 đã đặtĐặt phòng này"
+      ],
+      "invalidDateError": "Vui lòng nhập ngày theo dạng ngày/tháng/năm"
+    },
+    {
+      "step": "my bookings screen",
+      "h1": "Lịch của tôi",
+      "tableCount": 0,
+      "cardCount": 4,
+      "rows": [
+        "Họp nội bộPhòng 114/12/2026 · 09:00–10:00Đã đặtHủy lịch",
+        "Kiểm thử lượt testPhòng 114/12/2026 · 11:00–12:00Đã đặtHủy lịch",
+        "Rà soát kế hoạchPhòng 214/12/2026 · 13:30–14:30Đã đặtHủy lịch",
+        "Trao đổi tiến độPhòng 315/12/2026 · 14:00–15:30Đã đặtHủy lịch"
+      ],
+      "hasHuyButton": true
+    },
+    {
+      "step": "cancel booking",
+      "clicked": true,
+      "itemsAfter": [
+        "Họp nội bộPhòng 114/12/2026 · 09:00–10:00Đã hủy",
+        "Kiểm thử lượt testPhòng 114/12/2026 · 11:00–12:00Đã đặtHủy lịch",
+        "Rà soát kế hoạchPhòng 214/12/2026 · 13:30–14:30Đã đặtHủy lịch",
+        "Trao đổi tiến độPhòng 315/12/2026 · 14:00–15:30Đã đặtHủy lịch"
+      ],
+      "message": "Đã hủy lịch",
+      "dialogs": [
+        {
+          "type": "confirm",
+          "message": "Bạn có chắc muốn hủy lịch \"Họp nội bộ\" không?"
+        }
+      ]
+    },
+    {
+      "step": "after reload",
+      "items": [
+        "Họp nội bộPhòng 114/12/2026 · 09:00–10:00Đã hủy",
+        "Kiểm thử lượt testPhòng 114/12/2026 · 11:00–12:00Đã đặtHủy lịch",
+        "Rà soát kế hoạchPhòng 214/12/2026 · 13:30–14:30Đã đặtHủy lịch",
+        "Trao đổi tiến độPhòng 315/12/2026 · 14:00–15:30Đã đặtHủy lịch"
+      ]
+    },
+    {
+      "step": "back to booking screen",
+      "ok": true
+    }
+  ]
+}
